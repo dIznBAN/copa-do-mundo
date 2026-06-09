@@ -11,7 +11,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 const SELECOES = [
-  { id: 'brasil',    nome: 'Brasil',    bandeira: '🇧🇷' },
+  { id: 'brasil',    nome: 'Brasiiiiil',    bandeira: '🇧🇷' },
   { id: 'argentina', nome: 'Argentina', bandeira: '🇦🇷' },
   { id: 'franca',    nome: 'França',    bandeira: '🇫🇷' },
   { id: 'alemanha',  nome: 'Alemanha',  bandeira: '🇩🇪' },
